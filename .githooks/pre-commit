@@ -3,6 +3,8 @@
 #   git config core.hooksPath .githooks
 # Tries python, python3, then py, and skips any that cannot actually run
 # (the Windows Store "python3" stub exists but does nothing).
+# An optional local, untracked .githooks/secret-gate runs first if present (absent: nothing changes).
+if [ -x .githooks/secret-gate ]; then .githooks/secret-gate || exit 1; fi
 for py in python python3 py; do
   if command -v "$py" >/dev/null 2>&1 && "$py" -c "import sys" >/dev/null 2>&1; then
     exec "$py" tools/check_public.py --staged
