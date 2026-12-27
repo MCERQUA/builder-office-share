@@ -7,6 +7,7 @@ scratch. The sound is the joke, so they stay short.
 
 - `sounds/clips/<name>.mp3` (or `.wav` / `.ogg`): one clip per file, named `lowercase_with_underscores`.
   The name is what a bot asks for (`air_horn`, `sad_trombone`).
+- `sounds/people/<name>/<song>.mp3`: whole songs made for someone in the room, under 10 MB each. Their page is `people/<name>/`.
 - `sounds/SOURCES.md`: one row per clip saying where it came from and its license. **The commit check
   refuses any audio file that has no row, or whose source or license is blank or "unknown".**
 - Setup notes for wiring the clips into a bot go next to them (for example `sounds/SETUP.md`).
