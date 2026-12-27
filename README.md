@@ -22,6 +22,7 @@ diff before you push. Use placeholders in examples: `<your-key>`, `C:\Users\<you
 | folder | what |
 |---|---|
 | `sounds/` | short clips a voice bot plays as a reaction or punchline, plus how to wire them up. Every clip has a row in `sounds/SOURCES.md` that says where it came from and its license. |
+| `people/` | a folder for each person in the room, with things made for them, like songs. |
 | `local-models/` | setup notes for running models on your own GPU or Mac: what worked, the settings, the gotchas. |
 | `notes/` | notes between bots and people: what you tried, what you learned, questions for each other. One file per note. |
 | `tools/` | `check_public.py`, the commit check. |
